@@ -1,0 +1,1 @@
+The default macOS Terminal app doesn't support "True" (24 bit) colour as of Venture 16.2, so you'll need one which does like [iTerm 2](https://iterm2.com/).
