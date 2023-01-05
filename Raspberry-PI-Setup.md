@@ -1,0 +1,1 @@
+There's no version of the tree-sitter CLI tools available to run on arm64 yet so you get an error when running nvim and support for syntax highlighting of some languages (Swift for example) won't work.
