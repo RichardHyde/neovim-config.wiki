@@ -1,0 +1,1 @@
+You'll need a SSH app with support for "True" (24 bit) colours. From my testing so far [webSSH](https://apps.apple.com/gb/app/webssh-sysadmin-tools/id497714887) supports it, as does using SSH within [iSH Shell](https://apps.apple.com/gb/app/ish-shell/id1436902243), but [Prompt 2](https://apps.apple.com/gb/app/prompt-2/id917437289) doesn't.
