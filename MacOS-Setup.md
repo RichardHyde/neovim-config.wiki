@@ -3,7 +3,7 @@
 Everything can be installed via [Homebrew](https://brew.sh)
 
 ```
-brew install tree-sitter lua-language-server nevoid
+brew install tree-sitter lua-language-server neovim
 ```
 
 # Terminal
