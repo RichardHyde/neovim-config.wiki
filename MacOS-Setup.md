@@ -1,6 +1,6 @@
 # Installation
 
-Easiest way to install everything is via [Homebrew](https://brew.sh)
+Everything can be installed via [Homebrew](https://brew.sh)
 
 ```
 brew install neovim lua-language-server
